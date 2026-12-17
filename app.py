@@ -17,7 +17,7 @@ st.set_page_config(
 # --- Configuration ---
 DEFAULT_PDF = "Book_Food_Composition_Table_for_Pakistan_.pdf"
 EMBEDDING_MODEL = "all-MiniLM-L6-v2"
-GROQ_MODEL = "llama-3.1-8b-instant"
+GROQ_MODEL = "openai/gpt-oss-20b"
 CHUNK_SIZE = 700
 CHUNK_OVERLAP = 150
 TOP_K = 5
