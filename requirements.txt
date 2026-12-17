@@ -1,0 +1,7 @@
+flask
+gunicorn
+groq
+pypdf
+sentence-transformers
+faiss-cpu
+numpy
